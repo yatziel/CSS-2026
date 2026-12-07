@@ -1,0 +1,90 @@
+/* 
+
+    Fuentes
+
+    Las fuentes son un aspecto fundamental el diseño web, influye en la estética, legibilidad y jerarquía visual.
+
+    Para definir una familia tipográfica en CSS usamos la siguiente propiedad:
+
+    font-family: "Nombre de la fuente";
+
+    1. Web Safe Fonts (Fuentes Web Seguras)
+
+    Son tipografías predeterminadas y que se puede usar en cualquier dispositivo, sistema operativo o navegador web.
+
+    👉 Por estilo o categoría. Palabras Clave o Keywords para asignarlas.
+
+        - serif
+        - sans-serif
+        - monospace
+        - cursive
+        - fantasy
+
+    👉 Por nombre de la familia tipográfica
+
+        - Arial
+        - "Times New Roman"
+        - Verdana
+        - Geneva
+        - Tahoma
+        - ...
+
+    Se suele dar más de un valor a la propiedad de font-family. Cuando esto ocurre se deben separar por una coma (,).
+
+    Si el nombre de una familia tipográfica tiene más de una palabra se encierra entre comillas ""
+
+*/
+
+body {
+    font-family: serif; /* Default del user-agent */
+    font-family: sans-serif;
+    font-family: monospace;
+    font-family: cursive;
+    font-family: fantasy;
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Times New Roman", Times, serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* 
+
+    2. Fuentes Personalizadas
+
+    Son fuentes que nosotros elegimos de acuerdo al estilo de la web o a los lineamientos de la marca gráfica. 
+
+    - Fuentes externas 👉 Se llaman a través de recursos en linea o servidores remotos, por ejemplo: Google Fonts.
+    - Fuentes internas 👉 Se llaman a través de nuestras carpetas o servidor propio, necesitamos los archivos de cada fuente.
+
+
+*/
+
+h2 {
+    font-family: "Rubik Spray Paint", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* 
+
+    Llamamos a nuestra tipografía intenra con la sentencia
+    
+    @font-face {
+        font-family: "nombre tipografia";
+        src: url("ubicacion.formato") , format("format");
+    }
+
+*/
+
+@font-face {
+    font-family: Puchunguita;
+    src: url("./Syndra-SemiBold.otf"), format("otf");
+}
+
+p {
+    font-family: Puchunguita;
+}
